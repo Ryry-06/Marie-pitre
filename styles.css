@@ -1,0 +1,276 @@
+:root {
+  --beige: #eadcc8;
+  --brown-dark: #7a553a;
+  --brown: #9b7254;
+  --brown-light: #b48a6a;
+  --white: #ffffff;
+}
+
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+  font-family: "Comic Sans MS", "Trebuchet MS", sans-serif;
+}
+
+html {
+  scroll-behavior: smooth;
+}
+
+body {
+  background: var(--beige);
+
+}
+header {
+  position: relative;
+  background: var(--beige);
+  padding: 120px 20px 220px; 
+}
+
+
+.navbar {
+  display: flex;
+  justify-content: center;
+  gap: 40px;
+  padding: 25px 20px;
+}
+
+.navbar a {
+  text-decoration: none;
+  color: #3d2a1d;
+  font-size: 0.95rem;
+}
+
+.navbar a:hover {
+  opacity: 0.6;
+}
+
+
+.hero {
+  text-align: center;
+  margin-top: 40px;
+}
+
+.hero h1 {
+  font-size: 2.4rem;
+  font-weight: normal;
+}
+
+.hero p {
+  margin-top: 10px;
+}
+
+
+.wave {
+  position: absolute;
+  bottom: 0;
+  left: 0;
+  width: 100%;
+  height: 120px;
+  background: var(--brown-dark);
+  border-radius: 100% 100% 0 0;
+}
+
+main {
+  background: linear-gradient(var(--brown-dark), var(--brown-light));
+  padding: 120px 20px 200px; 
+  color: var(--white);
+}
+
+.section {
+  max-width: 900px;
+  margin: 0 auto 160px; 
+}
+
+
+.tag {
+  display: inline-block;
+  background: rgba(0,0,0,0.25);
+  padding: 6px 14px;
+  border-radius: 10px;
+  font-size: 0.9rem;
+  margin-bottom: 25px;
+}
+
+
+.about {
+  display: flex;
+  gap: 50px;
+  align-items: center;
+}
+
+
+.photo {
+  width: 260px;
+  height: 340px;
+ 
+}
+.photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  display: block;
+ border-radius: 14px;
+}
+
+.about p {
+  max-width: 500px;
+  line-height: 1.6;
+}
+
+
+.projects {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 20px;
+}
+
+.project {
+  min-height: 180px;
+  display: block;
+}
+.project-video {
+  width: 100%;
+  max-width: 450px; 
+  border-radius: 16px;
+  display: block;
+  margin-top: 10px;
+}
+
+.project.full {
+  grid-column: span 2;
+}
+.video-wrapper {
+  position: relative;
+  padding-bottom: 56.25%; 
+  height: 0;
+  overflow: hidden;
+  border-radius: 16px;
+  margin-top: 10px;
+  margin-left: 0; 
+}
+
+.video-wrapper iframe {
+  position: absolute;
+  top: 0;
+  left: 0;
+  width: 100%;
+  height: 100%;
+}
+
+.motion-design {
+  width: 100%;
+  max-width: 600px;
+  border-radius: 16px;
+  display: block;
+}
+
+
+.quotes {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 30px;
+}
+.quotes p {
+  min-height: 160px;
+}
+
+.links {
+  display: flex;
+  justify-content: center;
+  gap: 15px;
+  margin-top: 25px;
+}
+
+.cv-link {
+  display: inline-block;
+  margin-top: 25px;
+  padding: 10px 18px;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  text-decoration: none;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  transition: 0.2s;
+}
+
+.cv-link:hover {
+  background: rgba(255,255,255,0.35);
+}
+.linkedin-link {
+  display: inline-block;
+  margin-top: 15px;
+  padding: 10px 18px;
+  background: rgba(255,255,255,0.2);
+  color: white;
+  text-decoration: none;
+  border-radius: 12px;
+  font-size: 0.95rem;
+  transition: 0.2s;
+}
+
+.linkedin-link:hover {
+  background: rgba(255,255,255,0.35);
+}
+
+.tools {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 32px;
+  margin-top: 16px;
+}
+
+.tool {
+  position: relative;
+  text-align: center;
+}
+
+.tools img {
+  width: 80px;   
+  height: 80px;
+  object-fit: contain;       
+  opacity: 0.7;        
+  max-width: 100%;
+  transition: 0.3s ease;
+}
+
+.tools img:hover {
+  opacity: 1;           
+  transform: scale(1.1); 
+}
+
+.tool span {
+  position: absolute;
+  bottom: -28px;
+  left: 50%;
+  transform: translateX(-50%);
+  font-size: 14px;
+  opacity: 0;           
+  pointer-events: none;
+  transition: 0.3s ease;
+  white-space: nowrap;
+  font-weight: 500;
+}
+
+.tool:hover span {
+  opacity: 1;          
+}
+
+
+
+footer {
+  background: #5c4636;
+  color: #f0e6dd;
+  padding: 30px 20px;
+  text-align: center;  
+  font-size: 0.9rem;
+}
+
+footer a {
+  color: #f0e6dd;
+  text-decoration: underline;
+}
+
+footer a:hover {
+  opacity: 0.7;
+}
